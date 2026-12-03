@@ -24,17 +24,28 @@
     <title>APEX最新情報</title>
     <link>https://muse.ai/podcasts/feed/1311693172037714/161d09d2-5915-41e3-b9ee-d23f694022dd</link>
   </image>
-      <item>
-              <title>APEX最新情報 マッチメイキング実験と札幌への道！日本チームに注目</title>
-              <description>ユイとレンが解説：12月1日発表のマッチメイキング実験と、来年1月さっぽろで開かれるALGS年間王者決定戦の組み合わせ、日本チーム3つの出場</description>
-              <enclosure url="https://nora-10100.github.io/apex-podcast-feed/episodes/apex-8c4522c2-2026-12-02.mp3" length="1778046" type="audio/mpeg"/>
-              <guid isPermaLink="false">apex-8c4522c2-2026-12-02</guid>
-              <pubDate>Wed, 02 Dec 2026 08:05:00 +0000</pubDate>
-              <itunes:duration>219</itunes:duration>
-              <itunes:author>IT専門学生</itunes:author>
-              <itunes:explicit>false</itunes:explicit>
-              <itunes:episodeType>full</itunes:episodeType>
-      </item>
+    <item>
+          <title>APEX最新情報 ワイルドカード徹底ガイド！ラダー4中盤戦と札幌へのカウントダウン</title>
+          <description>ユイとレンが解説：12月1日から始まったワイルドカードの新ローテーションとカードの選び方、ラダー4の中盤戦、さっぽろで開かれるALGS年間王者決定戦へのカウントダウン</description>
+          <enclosure url="https://nora-10100.github.io/apex-podcast-feed/episodes/apex-4-f9809c51-2026-12-03.mp3" length="2176254" type="audio/mpeg"/>
+          <guid isPermaLink="false">apex-4-f9809c51-2026-12-03</guid>
+          <pubDate>Thu, 03 Dec 2026 08:10:00 +0000</pubDate>
+          <itunes:duration>269</itunes:duration>
+          <itunes:author>IT専門学生</itunes:author>
+          <itunes:explicit>false</itunes:explicit>
+          <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+          <title>APEX最新情報 マッチメイキング実験と札幌への道！日本チームに注目</title>
+          <description>ユイとレンが解説：12月1日発表のマッチメイキング実験と、来年1月さっぽろで開かれるALGS年間王者決定戦の組み合わせ、日本チーム3つの出場</description>
+          <enclosure url="https://nora-10100.github.io/apex-podcast-feed/episodes/apex-8c4522c2-2026-12-02.mp3" length="1778046" type="audio/mpeg"/>
+          <guid isPermaLink="false">apex-8c4522c2-2026-12-02</guid>
+          <pubDate>Wed, 02 Dec 2026 08:05:00 +0000</pubDate>
+          <itunes:duration>219</itunes:duration>
+          <itunes:author>IT専門学生</itunes:author>
+          <itunes:explicit>false</itunes:explicit>
+          <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
           <title>APEX最新情報 ラダー4開幕！ゴジラ最終日とオリンパス復活</title>
           <description>ユイとレンが解説：ラダー4開幕、ゴジライベント最終日、ワイルドカードで帰ってくるオリンパスの歴史</description>
